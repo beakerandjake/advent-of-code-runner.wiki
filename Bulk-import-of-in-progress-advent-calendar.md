@@ -5,7 +5,7 @@ Luckily version 1.7.0 added the `import` command which lets you inform advent-of
 It can be tedious to run the `import` command on multiple problems, using basic linux command line tools you can do a bulk import of many puzzles at once. 
 
 ## Step 1 - Create the Bulk Import File
-Create a text file at the root of your repository, each line of the text file should have three items a day, a level and the correct answer. The lines correspond to the `<day> <level> <answer>` arguments of the `import` command. You can add as many lines as you have puzzles to import.
+Create a text file at the root of your repository, each line of the text file should have three items a day, a level and the correct answer. The lines correspond to the `<day> <level> <answer>` arguments of the `import` command. You can add as many lines as you have puzzles to import. This file can be deleted after you finish importing.
 
 Here is an example where I add the answers to four puzzles:
 * Day 1 Level 1 answer: asdf
