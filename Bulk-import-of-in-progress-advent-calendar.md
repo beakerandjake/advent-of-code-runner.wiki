@@ -54,7 +54,7 @@ In the `npm run -- import --no-confirm --` portion of the command you may wonder
 
 When you run the command you should see output similar to this: 
 ```
-$ cat bulkImport.txt | xargs -n3 npm run -- import --no-confirm --
+$ cat bulkImport.txt | xargs -n3 npm run -- import --no-confirm -- && npm run stats -- --save
 
 > development@1.0.0 import
 > advent-of-code-runner import --no-confirm -- 1 1 asdf
